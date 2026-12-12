@@ -1,2 +1,2 @@
-# celador-scs
-Preparación oposiciones Celador SCS 2027
+# Celador/a SCS
+Aplicación independiente de preparación para estabilización 2022. Banco de 300 preguntas extraídas del certificado definitivo. 13 bloques didácticos, no numeración oficial. Firebase Auth con Google y Firestore: users/{uid}/sessions/{sessionId}. Cada respuesta se guarda por ID de pregunta dentro de una sesión y las estadísticas se derivan de las respuestas. Evitar estudiar la misma sesión simultáneamente en dos dispositivos: la última escritura de una misma respuesta o posición prevalece. Los datos no están en GitHub. Las ayudas no sustituyen protocolos sanitarios vigentes. Verificar: iniciar sesión, responder, comprobar estado sincronizado, abrir otro dispositivo con misma cuenta, continuar; probar una cuenta diferente. Reglas Firestore configuradas por el propietario. Plan Spark, sujeto a cuotas.
